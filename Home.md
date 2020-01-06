@@ -1,12 +1,14 @@
 # Schedule
 
 ## Week 1
-#### Day 1: Setup + Intro to the Internet & Design Principles
-> __0. Intro, Design Principles, Internet 101, Setup, Terminal, Git Version Control__
+#### Day 1: Setup + Intro to the Internet & Typographic Design Principles
+> __0. Intro, Setup, Typographic Design Principles, Internet 101, File Structure, Terminal, Github__
 * HW
-	* Independent Learning 1. [HTML Essential Training](https://www.linkedin.com/learning/html-essential-training/) by James Williamson (Sections 1-6).
+	* Independent Learning 1. [Introduction to Basic HTML and HTML5](https://www.freecodecamp.org/learn/responsive-web-design/basic-html-and-html5/) on freecodecamp (Section: Responsive Web Design Certification -- Intro to Basic HTML and HTML5; Lessons 0-28).
+	* Reading 1. Paul Ford, [What is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/). You only need to read the chapter that you were assigned for tomorrow's class, but if you want to read all of the chapters, feel free! It's a good read.
+	* Optional Lynda Tutorial on HTML Essentials. [HTML Essential Training](https://www.linkedin.com/learning/html-essential-training/) by James Williamson (Sections 1-6).
 
-#### Day 2: HTML Foundations
+<!-- #### Day 2: HTML Foundations
 > __HTML, Git Version Control__
 * HW
   * Exercise 1. Research and Select a Joseph Müller-Brockman poster for Exercise 1. Watch the CSS tutorials, particularly the parts on positioning to start thinking about how to recreate and animate the poster on the web.
@@ -74,4 +76,4 @@
 * HW
   * FIX UP/FINISH ALL PREVIOUS PROJECTS, EXERCISES, AND READINGS. If you haven't finished certain projects, exercises, or reading responses, now is the time to make sure everything is complete and polished. You'll want everything done as you put together your compilation site. We will be grading your performance for the course based on what's submitted in the compilation site.
   * Project 4. Compilation. Come in with a draft of the desktop or mobile version of your compilation site to be critiqued (if you can do both, even better!). Don't forget to include an about me section for you compilation site, as well as a section for all of the process (wire frames, moodboards, site architectures, mockups etc.) drafts you've created for your sites.
-  * Reading 4. [New Clues](https://www.wired.com/story/internet-under-fire-gets-new-manifesto/)
+  * Reading 4. [New Clues](https://www.wired.com/story/internet-under-fire-gets-new-manifesto/) -->

@@ -1,6 +1,6 @@
 # Projects
 
-## Project 4: Compilation
+<!-- ## Project 4: Compilation
 * Compile all of your work into a single website. These should all be linked from an index.html file living at your repository root.
 * Be sure to organize your files into appropriate folders (avoid spaces and capitals)
 * Be consistent in your naming
@@ -78,4 +78,4 @@ Choose and study a “default” of the web and either enhance it or subvert it.
 * Combine with imagery and sketch out a design for this text.
 * Translate this sketch into HTML & CSS
 * Reference on designing for the screen: [What Screens Want](https://www.frankchimero.com/writing/what-screens-want/)
-* Due **Monday January 14.**
+* Due **Monday January 14.** -->
