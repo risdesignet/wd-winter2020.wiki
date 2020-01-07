@@ -8,14 +8,15 @@
 	* Reading 1. Paul Ford, [What is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/). You only need to read the chapter that you were assigned for tomorrow's class, but if you want to read all of the chapters, feel free! It's a good read.
 	* Optional Lynda Tutorial on HTML Essentials. [HTML Essential Training](https://www.linkedin.com/learning/html-essential-training/) by James Williamson (Sections 1-6).
 
-<!-- #### Day 2: HTML Foundations
+ #### Day 2: HTML Foundations
 > __HTML, Git Version Control__
 * HW
-  * Exercise 1. Research and Select a Joseph Müller-Brockman poster for Exercise 1. Watch the CSS tutorials, particularly the parts on positioning to start thinking about how to recreate and animate the poster on the web.
-  * Independent Learning 2. [CSS Essential Training 1](https://www.linkedin.com/learning/css-essential-training-1/) by Christina Truong (Sections 1-4).
-  * Independent Learning 3. [CSS Essential Training 2](https://www.linkedin.com/learning/css-essential-training-2/) by Christina Truong (Sections 1-4)
+  * Independent Learning 2. [Basic CSS](https://www.freecodecamp.org/learn/responsive-web-design/basic-css/) on freecodecamp (Section: Responsive Web Design Certification -- Basic CSS; Lessons 0-44).
+  * Reading 2. Louise Drulhe, [Critical Atlas of Internet](http://internet-atlas.net/). You will be creating a written and graphic response to this reading due next week.
+  * Optional Lynda Tutorial. [CSS Essential Training 1](https://www.linkedin.com/learning/css-essential-training-1/) by Christina Truong (Sections 1-4).
+  * Optional Lynda Tutorial. [CSS Essential Training 2](https://www.linkedin.com/learning/css-essential-training-2/) by Christina Truong (Sections 1-4)
 
-
+<!--
 #### Day 3: CSS Foundations
 > __CSS__
 * HW
