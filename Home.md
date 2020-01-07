@@ -8,8 +8,8 @@
 	* Reading 1. Paul Ford, [What is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/). You only need to read the chapter that you were assigned for tomorrow's class, but if you want to read all of the chapters, feel free! It's a good read.
 	* Optional Lynda Tutorial on HTML Essentials. [HTML Essential Training](https://www.linkedin.com/learning/html-essential-training/) by James Williamson (Sections 1-6).
 
- #### Day 2: HTML Foundations
-> __HTML, Git Version Control__
+ #### Day 2: HTML and Web Design Foundations
+> __HTML, Web Design Process__
 * HW
   * Independent Learning 2. [Basic CSS](https://www.freecodecamp.org/learn/responsive-web-design/basic-css/) on freecodecamp (Section: Responsive Web Design Certification -- Basic CSS; Lessons 0-44).
   * Reading 2. Louise Drulhe, [Critical Atlas of Internet](http://internet-atlas.net/). You will be creating a written and graphic response to this reading due next week.
