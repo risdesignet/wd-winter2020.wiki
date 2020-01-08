@@ -71,11 +71,12 @@ Choose and study a “default” of the web and either enhance it or subvert it.
 * Determine an approach to illustrate your findings.
 * Develop your site in HTML, CSS, and JavaScript. How does the visual and interactive language support the content?
 * Due **Monday January 22.**
-
-## Project 1: Styling Lyrics
->Choose a text and use web technologies as an expressive platform for it using HTML & CSS
-* Pick an expressive piece of text: song lyrics, a poem, a manifesto, etc.
-* Combine with imagery and sketch out a design for this text.
-* Translate this sketch into HTML & CSS
+-->
+## Project 1: Styling "What Is Code Text"
+>Project 1. The internet is a revolutionary publishing platform, allowing for the global distribution of content for relatively little cost. In this project, we want you to think about designing a reading experience for a particular audience on the web. What should publishing or reading be like on the internet? Should it imitate previous mediums, like books or magazine publications, or should it be something else entirely? Redesign and program the chapter you were assigned from the Paul Ford "What Is Code" text paying particular attention to typography, composition, voice, sequence, and audience.
+* Analyze the content of your text. Create a taxonomy and/or informational sitemap of the different elements that need to be designed for.
+* Pick an audience to design for: RISD Parents, Millennials, Your five year old self, Plants. Write a few personas to help identify the core objectives to keep in mind for your site design. ex. “As a graduate student, I want to be able to search for the cheapest textbook and have it arrive as soon as possible.”
+* Create a blueprint of your website using some combination of wireframes, mockups, moodboards, and design manual.
+* Build your site! It can be a single page, or multiple pages. It is up to you to decide what the reading experience should be.
 * Reference on designing for the screen: [What Screens Want](https://www.frankchimero.com/writing/what-screens-want/)
-* Due **Monday January 14.** -->
+* Due **Monday January 13.**
