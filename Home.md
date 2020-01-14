@@ -24,16 +24,19 @@
   * Reading Response 1. Read Luise Drulhe's "Critical Atlas of the Internet" and create a written and graphic response to the reading **DUE MONDAY 1/13**. There is no requirement for the length of your written response. It can be a multi-page essay, a tweet, a poem, a gutteral response. Your written response should be paired with a visual graphic response. The writing and graphic should work together to illustrate your critical thinking about the content of the reading. Additionally, the written and graphic response should be designed for the web and should be made into a web.
   * Independent Learning 3. [CSS Flexbox](https://www.freecodecamp.org/learn/responsive-web-design/css-flexbox/) on freecodecamp (Section: Responsive Web Design Certification -- CSS Flexbox; Lessons 0–17).
   * Independent Learning 3. [CSS Grid](https://www.freecodecamp.org/learn/responsive-web-design/css-grid/) on freecodecamp (Section: Responsive Web Design Certification -- CSS Grid; Lessons 0–22).
-  * Independent Learning 3. [Applied Visual Design](https://www.freecodecamp.org/learn/responsive-web-design/applied-visual-design/) by Christina Truong (Section: Responsive Web Design Certification -- Applied Visual Design; Lessons 0–34).
+  * Independent Learning 3. [Applied Visual Design](https://www.freecodecamp.org/learn/responsive-web-design/applied-visual-design/) (Section: Responsive Web Design Certification -- Applied Visual Design; Lessons 0–34).
   * Optional Lynda Tutorial. [CSS Essential Training](https://www.linkedin.com/learning/css-essential-training-3/) by Christina Truong (Sections 1–4).
   * Optional Lynda Tutorial. [CSS Animation](https://www.lynda.com/CSS-tutorials/Welcome/439683/461516-4.html?srchtrk=index%3a14%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2	) by Val Head (Sections 1-6).
 
 <!--
-#### Day 4: Motion and Transformations
-> __Review Project 1. Styling Lyrics, Motion and Transformations Lesson, Develop Joseph Müller-Brockmann Poster Site__
+#### Day 4: CSS Grid, Motion and Transformations
+> __Review Project 1. What Is Code, Motion and Transformations Lesson, Develop Joseph Müller-Brockmann Poster Site__
 * HW
-  * Exercise 1. Make and animate your Joseph Müller-Brockmann poster on the web **DUE TUESDAY 1/15**
-  * Independent Learning 7. [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 1–3)
+  * Exercise 1. Make and animate your Joseph Müller-Brockmann poster on the web
+  * Independent Learning 3. [Applied Visual Design](https://www.freecodecamp.org/learn/responsive-web-design/applied-visual-design/) (Section: Responsive Web Design Certification -- Applied Visual Design; Lessons 35–52).
+  * Independent Learning 4. [Responsive Web Design Principles](https://www.freecodecamp.org/learn/responsive-web-design/responsive-web-design-principles/) (Section: Responsive Web Design Certification -- Responsive Web Design Principles; Lessons 0–4).
+  * Reading 2. Olia Lialina, [Vernacular Web 1](http://art.teleportacia.org/observation/vernacular/) & Zach Mandeville, [Basic HTML is the New Punk Folk Explosion](https://coolguy.website/writing/basic-html-is-the-new-punk-folk-explosion.html)
+  * Optional Lynda Tutorial. [CSS Animation](https://www.lynda.com/CSS-tutorials/Welcome/439683/461516-4.html?srchtrk=index%3a14%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2	) by Val Head (Sections 1-6).
 
 #### Day 5: Basic JavaScript
 > __Basic JavaScript Lesson, Work on Exercise 1. Joseph Müller-Brockmann Poster, Review Exercise 1__
