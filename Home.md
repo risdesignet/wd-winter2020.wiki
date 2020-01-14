@@ -28,7 +28,7 @@
   * Optional Lynda Tutorial. [CSS Essential Training](https://www.linkedin.com/learning/css-essential-training-3/) by Christina Truong (Sections 1–4).
   * Optional Lynda Tutorial. [CSS Animation](https://www.lynda.com/CSS-tutorials/Welcome/439683/461516-4.html?srchtrk=index%3a14%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2	) by Val Head (Sections 1-6).
 
-<!--
+
 #### Day 4: CSS Grid, Motion and Transformations
 > __Review Project 1. What Is Code, Motion and Transformations Lesson, Develop Joseph Müller-Brockmann Poster Site__
 * HW
@@ -37,7 +37,7 @@
   * Independent Learning 4. [Responsive Web Design Principles](https://www.freecodecamp.org/learn/responsive-web-design/responsive-web-design-principles/) (Section: Responsive Web Design Certification -- Responsive Web Design Principles; Lessons 0–4).
   * Reading 2. Olia Lialina, [Vernacular Web 1](http://art.teleportacia.org/observation/vernacular/) & Zach Mandeville, [Basic HTML is the New Punk Folk Explosion](https://coolguy.website/writing/basic-html-is-the-new-punk-folk-explosion.html)
   * Optional Lynda Tutorial. [CSS Animation](https://www.lynda.com/CSS-tutorials/Welcome/439683/461516-4.html?srchtrk=index%3a14%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2	) by Val Head (Sections 1-6).
-
+<!--
 #### Day 5: Basic JavaScript
 > __Basic JavaScript Lesson, Work on Exercise 1. Joseph Müller-Brockmann Poster, Review Exercise 1__
 * HW
