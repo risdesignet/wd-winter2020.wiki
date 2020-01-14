@@ -63,15 +63,11 @@ repository-name(root)
 * Pay close attention to the user experience. What information orients / disorients?
 * Incorporate at least one interactive element using jQuery / JavaScript.
 * Due **Monday January 28**
+-->>
+## 2: Web as Canvas/Visual Translation
+Pick a work from the RISD Museum or Special Collections at the Fleet Library. What strikes you about the work? Break down its visual characteristics: size, texture, color, composition, context, materiality etc. Maybe it's the sound it makes, its smell, the way it moves, or the way it is sequenced. Sit with it a while and study it closely. Write down what you observe. Make a sketch of it in your journal or take a picture or video of it that you can use as a reference. Turn your observations into variables and use them to create a new work for the web. How can you translate what you observed into a new work that utilizes the materiality and characteristics of the web? For example, if the artwork you've chosen is massive, how can you create that sense of largeness on the web with your work? If it's delicate, how do you simulate delicacy on the web? If it smells of wet decaying leaves, how can you trigger that smell to your viewer? How do you represent decay on a webpage? If your work is a mottled red, how do you replicate those changing hues? In this project, we want you to practice visual research and translation as a means of creating new works. You should place a heavy emphasis on experimenting with methods of translating your sensory experiences of another work onto the web.
+* Due **Tuesday January 21.**
 
-## 2: (De)design Systems
-Choose and study a “default” of the web and either enhance it or subvert it. Whether you are subverting or enhancing the behavior, be deliberate; the site should demonstrate self-consciousness in its mode of construction.
-* Pick a system, convention, or trend of the web (either past or present.) Study its iterations.
-* What is / is not communicated with this? What audiences does it assume? What systems does it support / not support?
-* Determine an approach to illustrate your findings.
-* Develop your site in HTML, CSS, and JavaScript. How does the visual and interactive language support the content?
-* Due **Monday January 22.**
--->
 ## Project 1: Styling "What Is Code Text"
 >Project 1. The internet is a revolutionary publishing platform, allowing for the global distribution of content for relatively little cost. In this project, we want you to think about designing a reading experience for a particular audience on the web. What should publishing or reading be like on the internet? Should it imitate previous mediums, like books or magazine publications, or should it be something else entirely? Redesign and program the chapter you were assigned from the Paul Ford "What Is Code" text paying particular attention to typography, composition, voice, sequence, and audience.
 * Analyze the content of your text. Create a taxonomy and/or informational sitemap of the different elements that need to be designed for.
