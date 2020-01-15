@@ -37,15 +37,17 @@
   * Independent Learning 4. [Responsive Web Design Principles](https://www.freecodecamp.org/learn/responsive-web-design/responsive-web-design-principles/) (Section: Responsive Web Design Certification -- Responsive Web Design Principles; Lessons 0–4).
   * Reading 2. Olia Lialina, [Vernacular Web 1](http://art.teleportacia.org/observation/vernacular/) & Zach Mandeville, [Basic HTML is the New Punk Folk Explosion](https://coolguy.website/writing/basic-html-is-the-new-punk-folk-explosion.html)
   * Optional Lynda Tutorial. [CSS Animation](https://www.lynda.com/CSS-tutorials/Welcome/439683/461516-4.html?srchtrk=index%3a14%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2	) by Val Head (Sections 1-6).
-<!--
-#### Day 5: Basic JavaScript
-> __Basic JavaScript Lesson, Work on Exercise 1. Joseph Müller-Brockmann Poster, Review Exercise 1__
-* HW
-  * Project 2. (De)Design Systems. Pick a web trend to either enhance or subvert using HTML, CSS, and/or JavaScript (full assignment description under the exercises section of class wiki) **DUE TUESDAY 1/22**
-  * Project 3. A Record. Start thinking about a project that incorporates data recorded across a period of time. Begin gathering that data, as well as the media you'll use to help represent that data. Create a wireframe/mockup for __BOTH MOBILE and DESKTOP__ that shows the layout of the site and user interactions. A wireframe would be fine as an initial site plan (as opposed to a total mockup in photoshop or illustrator), however you should also be making considerations about the typefaces you'll use, your color scheme, textures, mood/feel, and any other graphic decisions that will enhance the graphic communication of your data. The goal is to make as many of the design decisions you can before coding your site so you have a good roadmap from which to work.   **DUE WEDNESDAY 1/23**
-  * Independent Learning 7. [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 4, 5, 7, and 9). You can do the challenge exercises as well in sections 6 and 8 for extra practice, but, those exercises while encouraged, will not be graded.
-  * Reading 2. Olia Lialina, [Vernacular Web 1](http://art.teleportacia.org/observation/vernacular/) & Alexander R. Galloway, [Jodi's Infrastructure](http://www.e-flux.com/journal/74/59810/jodi-s-infrastructure/)
 
+
+#### Day 5: Live Drawing with CSS
+> __CSS Images, Shapes, p5js, Dead Fish__
+* HW
+  * Project 2. Web as Canvas/Visual Translation. (full assignment description under the projects section of class wiki) **DUE TUESDAY 1/21**
+  * Create written and graphic response to Reading 2. Olia Lialina, [Vernacular Web 1](http://art.teleportacia.org/observation/vernacular/). Also read Zach Mandeville, [Basic HTML is the New Punk Folk Explosion](https://coolguy.website/writing/basic-html-is-the-new-punk-folk-explosion.html)
+  * Independent Learning 5. [Basic Javascript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) (Section: Javascript Algorithms and Data Structures Certification -- Basic Javascript; Lessons 0–110)
+  * Optional Independent Learning 5. [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 4, 5, 7, and 9). You can do the challenge exercises as well in sections 6 and 8 for extra practice, but, those exercises while encouraged, will not be graded.
+
+<!--
 #### Day 6: JavaScript Objects and Classes
 > __Review Project 2 (De)Design systems, JavaScript Objects lesson__
 * HW
