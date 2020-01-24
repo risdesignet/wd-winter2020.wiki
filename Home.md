@@ -47,21 +47,22 @@
   * Independent Learning 5. [Basic Javascript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) (Section: Javascript Algorithms and Data Structures Certification -- Basic Javascript; Lessons 0–110)
   * Optional Independent Learning 5. [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 4, 5, 7, and 9). You can do the challenge exercises as well in sections 6 and 8 for extra practice, but, those exercises while encouraged, will not be graded.
 
+#### Day 6: JavaScript Fundamentals
+> __Review Project 2 Web As Canvas, JavaScript Fundamentals Lesson__
+* HW
+  * Independent Learning 6. [Basic Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/) on FreeCodeCamp (Section: Javascript Algorithms and Data Structures Certification -- Basic Data Structures; Lessons 0–20).
+  * Independent Learning 7. [Object Oriented Programming](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/) on FreeCodeCamp (Section: Javascript Algorithms and Data Structures Certification -- Object Oriented Programming; Lessons 0–26).
+  * Optional Independent Learning 5. [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 4, 5, 7, and 9). You can do the challenge exercises as well in sections 6 and 8 for extra practice, but, those exercises while encouraged, will not be graded.
+
+#### Day 7: JavaScript Objects, Data, and DOM ManipulationClasses
+> __ JavaScript Objects lesson, DOM Manipulation with JavaScript__
+* HW
+  * Project 3. A Record. Create a timeline of at least 6 events from your life or your time at RISD/Brown and represent them on the web. Use JavaScript objects and/or arrays to store data about each event. Make the timeline responsive by displaying information or triggering animations through user interaction, meaning elements of the site should be revealed through user engagement. While it is good to think about creating a narrative experience for your timeline, or creating a design system to display the information, you should place greater attention this week towards executing the following: 1) Storing data in JavaScript Objects and Arrays to be later accessed through user interaction; 2) Adding event listeners to the DOM to record user interactions; 3) Manipulating the DOM once a user interacts with the page; 4) Embedding sets of instructions in functions. **DUE MONDAY 1/27**
+  * Independent Learning 6. [Basic Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/) on FreeCodeCamp (Section: Javascript Algorithms and Data Structures Certification -- Basic Data Structures; Lessons 0–20).
+  * Independent Learning 7. [Object Oriented Programming](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/) on FreeCodeCamp (Section: Javascript Algorithms and Data Structures Certification -- Object Oriented Programming; Lessons 0–26).
+  * Reading 3. Laurel Schwaltz, [My Website is a Shifting House Next to a River of Knowledge. What Could Yours Be?](https://thecreativeindependent.com/people/laurel-schwulst-my-website-is-a-shifting-house-next-to-a-river-of-knowledge-what-could-yours-be/). Create a Graphic Response to this reading.
+
 <!--
-#### Day 6: JavaScript Objects and Classes
-> __Review Project 2 (De)Design systems, JavaScript Objects lesson__
-* HW
-  * Project 3. A Record. Start thinking about a project that incorporates data recorded across a period of time. Begin gathering that data, as well as the media you'll use to help represent that data. Create a wireframe/mockup for __BOTH MOBILE and DESKTOP__ that shows the layout of the site and user interactions. A wireframe would be fine as an initial site plan (as opposed to a total mockup in photoshop or illustrator), however you should also be making considerations about the typefaces you'll use, your color scheme, textures, mood/feel, and any other graphic decisions that will enhance the graphic communication of your data. The goal is to make as many of the design decisions you can before coding your site so you have a good roadmap from which to work.   **DUE WEDNESDAY 1/23**
-  * Independent Learning 8. [JavaScript and JSON](https://www.lynda.com/JavaScript-tutorials/Welcome/114901/125757-4.html) by Ray Villalobos (Sections 1-4).
-  * Independent Learning 9. [JavaScript and AJAX](https://www.lynda.com/Ajax-tutorials/Welcome/114900/120859-4.html) by Ray Villalobos (Sections 1-4).
-
-#### Day 7: JavaScript Objects and Classes
-> __Review Project 3 A Record Design Mockups, JavaScript Objects lesson, JQuery Lesson__
-* HW
-  * Project 3. A Record. **DUE MONDAY 1/28**
-  * Independent Learning 10. [JQuery Essential Training](https://www.lynda.com/jQuery-tutorials/jQuery-Essential-Training/494389-2.html) by Joe Marini (Sections 1-5).
-  * Reading 3. Samuel Earle, [Capitalism vs. Privacy](https://www.jacobinmag.com/2017/04/google-facebook-informational-capitalism/) & Louise Drulhe, [Critical Atlas of Internet](http://internet-atlas.net/)
-
 #### Day 8: Website Planning, Web Tricks
 > __Review Project 3. A Record, Reading Discussions, Website Planning lesson, JQueryUI, Media Queries, Parallax Effect, and Sticky Elements demos__
 * HW
