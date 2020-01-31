@@ -63,12 +63,12 @@
   * Independent Learning 8. [JavaScript DOM Manipulation Tutorial](https://www.w3schools.com/js/js_htmldom.asp) on w3schools (Section: JS HTML DOM -- Object Oriented Programming; Lessons DOM Intro–DOM Node Lists).
   * Reading 3. Laurel Schwaltz, [My Website is a Shifting House Next to a River of Knowledge. What Could Yours Be?](https://thecreativeindependent.com/people/laurel-schwulst-my-website-is-a-shifting-house-next-to-a-river-of-knowledge-what-could-yours-be/). Create a Graphic Response to this reading.
 
-<!--
-#### Day 8: Website Planning, Web Tricks
-> __Review Project 3. A Record, Reading Discussions, Website Planning lesson, JQueryUI, Media Queries, Parallax Effect, and Sticky Elements demos__
+
+#### Day 8: Javascript Data and Manipulation
+> __Review Project 3. A Record, Review JavaScript Objects, DOM manipulation, and JavaScript Event Listeners.__
 * HW
-  * Project 3. A Record. **Finish Mobile Version**
-  * Project 4. Compilation site planning. Create Site Map, Wireframes, and Answer the Following Questions about your Project 4. Compilation Site:
+  * Complete Project 3. A Record for crit tomorrow.
+  * If you have finished Project 3, begin working on Project 4. Compilation site. Start planning the site. It might be useful to Create a Site Map, Wireframes, and Answer the Following Questions about your Project 4. Compilation Site:
     * Audience:
       * Who do you feel are your site's audiences?
       * What are the demographics of these audiences?
@@ -81,9 +81,19 @@
       * What message do you need to get across?
       * What is the voice and personality you want to give off?
 
-#### Day 9: Web Tools and Libraries
-> __Review Project 4. Compilation Website Plans, Web Tools and Libraries lesson, Coding time__
+#### Day 9: Web Libraries and Responsive Design
+> __Review Project 3. Responsive Web Design Principles, Introduction to JQuery__
+* HW
+  * FIX UP/FINISH ALL PREVIOUS PROJECTS, READING RESPONSES, AND EXERCISES. If you haven't finished certain projects, exercises, or reading responses, now is the time to make sure everything is complete and polished. You'll want everything done as you put together your compilation site. We will be grading your performance for the course based on what's submitted in the compilation site.
+  * Project 4. Compilation. Come in with a draft of the desktop or mobile version of your compilation site to be critiqued on **MONDAY 2/3** (if you can do both, even better!). Don't forget to include an about me section for you compilation site, as well as a section for all of the process (wire frames, moodboards, site architectures, mockups etc.) drafts you've created for your sites.
+  * OPTIONAL Independent Learning 9. [JQuery](https://www.freecodecamp.org/learn/front-end-libraries/jquery/) on freecodecamp (Section: FRONT END LIBRARIES CERTIFICATION -- JQuery; Lessons 1-18).
+  * OPTIONAL Reading 4. [New Clues](https://www.wired.com/story/internet-under-fire-gets-new-manifesto/)
+
+
+<!--  
+#### Day 9: Web Libraries and Responsive Design
+> __Review Project 3. Compilation Website Plans, Web Tools and Libraries lesson, Coding time__
 * HW
   * FIX UP/FINISH ALL PREVIOUS PROJECTS, EXERCISES, AND READINGS. If you haven't finished certain projects, exercises, or reading responses, now is the time to make sure everything is complete and polished. You'll want everything done as you put together your compilation site. We will be grading your performance for the course based on what's submitted in the compilation site.
   * Project 4. Compilation. Come in with a draft of the desktop or mobile version of your compilation site to be critiqued (if you can do both, even better!). Don't forget to include an about me section for you compilation site, as well as a section for all of the process (wire frames, moodboards, site architectures, mockups etc.) drafts you've created for your sites.
-  * Reading 4. [New Clues](https://www.wired.com/story/internet-under-fire-gets-new-manifesto/) -->
+  * OPTIONAL Reading 4. [New Clues](https://www.wired.com/story/internet-under-fire-gets-new-manifesto/) & [Jodi's Infrastructure](https://www.e-flux.com/journal/74/59810/jodi-s-infrastructure/)-->

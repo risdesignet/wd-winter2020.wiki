@@ -1,11 +1,12 @@
 # Projects
 
-<!-- ## Project 4: Compilation
+## Project 4: Compilation
 * Compile all of your work into a single website. These should all be linked from an index.html file living at your repository root.
 * Be sure to organize your files into appropriate folders (avoid spaces and capitals)
 * Be consistent in your naming
 * Site should work for both large and small screens
-* Every Project and Exercise should be in their own respective folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. In addition, you should have an "About Me" section, and section with all of your reading responses which you posted on Slack. Below is a sample folder structure:
+* Your site should include the following: 1) projects 1, 2, and 3; 2) reading responses to Louise Druhle, Olia Lialina, and Laurel Schwaltz; 3) documentation of any process work like site mockups, wireframes, research, or additional web based work/sketches you created; 4) an about me section; 5) any exercises you would like to include that you worked on in class;
+* A note on site structure: Every Project, Reading Response, and Exercise should be in their own respective folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. Size the images down to the exact dimensions you will be using them for your site to keep from slowing down your web page. Your "About Me" section can be in any form you would like to represent yourself—short bio, artist statement, a poem etc.—but it should also include your name and a link to your github page. Below is a sample folder structure:
 
 ```
 repository-name(root)
@@ -52,11 +53,11 @@ repository-name(root)
     .
     .
 ```
-* Due **Wednesday February 6**
--->
+* Due **Wednesday February 5**
+
 
 ## Project 3: A Record
->Choose a span of time to represent as a multi-page or single page website. This might be your personal history (every year of your life), your activities over a 7 day week, or a 24-hour period. There should be at least 6 events in your timeline. Use JavaScript objects and/or arrays to store data about each event. Make the timeline responsive by displaying information or triggering animations through user interaction, meaning elements of the site should be revealed through user engagement. While it is good to think about creating a narrative experience for your timeline, or creating a design system to display the information, you should place greater attention this week towards executing the following: 1) Storing data in JavaScript Objects and Arrays to be later accessed through user interaction; 2) Adding event listeners to the DOM to record user interactions; 3) Manipulating the DOM once a user interacts with the page; 4) Embedding sets of instructions in functions. Deliverables: 
+>Choose a span of time to represent as a multi-page or single page website. This might be your personal history (every year of your life), your activities over a 7 day week, or a 24-hour period. There should be at least 6 events in your timeline. Use JavaScript objects and/or arrays to store data about each event. Make the timeline responsive by displaying information or triggering animations through user interaction, meaning elements of the site should be revealed through user engagement. While it is good to think about creating a narrative experience for your timeline, or creating a design system to display the information, you should place greater attention this week towards executing the following: 1) Storing data in JavaScript Objects and Arrays to be later accessed through user interaction; 2) Adding event listeners to the DOM to record user interactions; 3) Manipulating the DOM once a user interacts with the page; 4) Embedding sets of instructions in functions. Deliverables:
 * Gather data and contents (imagery, etc.) Consider different forms of media. Store data using JavaScript.
 * Determine a navigational system suitable for your framework: is it linear or modular? How do you build a sequence? How do you express the passage or experience of time? What is the website about? Pay close attention to the user experience. What information orients / disorients?
 * Incorporate at least one interactive element to the page using JavaScript Event Listeners.
